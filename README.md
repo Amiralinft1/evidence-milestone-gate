@@ -23,7 +23,7 @@ The intended flow is:
 - Evidence can be submitted in `OPEN`, `REVISION_REQUIRED`, or `NEEDS_CLARIFICATION`.
 - `evaluate_submission` can be called only while the phase is `SUBMITTED`.
 - If consensus is undetermined, the transaction does not update contract state.
-- Configuration and evaluation events are appended to the contract history.
+- Configuration, submission, and evaluation events are appended to the contract history.
 
 ## Consensus
 
